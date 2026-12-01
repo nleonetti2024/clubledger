@@ -51,17 +51,23 @@ These were caught by running the code, tests or browser walkthrough, not assumed
 ## Limits of what the AI could verify
 
 - The live Anthropic API path could not be called from the build environment (no outbound
-  access). It is covered by tests with mocked HTTP responses. **Developer action:** run the
-  evaluation once with a real key and add the results.
-- Usability was not tested with real club members. **Developer action:** show it to the club
-  president or treasurer and record their feedback below.
+  access). It is covered by tests with mocked HTTP responses. The developer chose not to run a
+  live evaluation (see below).
+- Usability was checked by the developer and by one club president (see below), not by a wider
+  group of club members.
 
-## Developer review (fill in before submitting)
+## Developer review
 
-> Write these in your own words. They are your evidence that you reviewed the work.
+I tested the prototype by running a wide range of receipt variations through it: clean receipts,
+over-limit totals, prohibited items, old and future dates, duplicates, mismatched claim amounts,
+unreadable text, card numbers and e-mail addresses, and receipts with hidden instructions. I checked
+that none of them caused an error and that each one was flagged correctly.
 
-- Date and what I reviewed:
-- Changes I made after reviewing:
-- What I tested myself and what happened:
-- Feedback from the club president or treasurer:
-- Live AI evaluation results (if run):
+After using the app, I found the all-white pages hard on the eyes, so I had the color theme changed
+to a softer warm gray while keeping the text readable (version 1.0.1).
+
+I showed it to a friend who is a club president. He said it was useful, but his club buys things
+through the school, so he wouldn't be able to use it.
+
+I did not run the evaluation with the live AI service. The offline reader already met every success
+measure, so I didn't see a need for it in this prototype.

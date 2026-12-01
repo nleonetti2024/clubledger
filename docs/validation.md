@@ -71,9 +71,12 @@ All checks passed!
   real weakness.
 - **Keyword rules can miss synonyms** (e.g. "Bud Light" without the word "beer"). An AI-based
   "possible prohibited item" hint is a candidate improvement, but it would stay advisory.
-- **The live AI path is verified with mocked HTTP only.** The network in the build environment
-  could not reach the API. To record live evidence, run with a key:
+- **The live AI path is verified with mocked HTTP only.** It was not evaluated with real API calls;
+  the offline reader met every success measure on its own. To record live evidence later, run with a key:
   `CLUBLEDGER_EXTRACTOR=anthropic python scripts/evaluate.py --markdown docs/evaluation-results-ai.md`.
+- **Stakeholder feedback.** A club president found it useful, but his club buys through the school
+  instead of reimbursing members, so he could not use it. ClubLedger fits clubs where members pay
+  out of pocket.
 - **Duplicate detection is exact** on vendor, date and total. A re-typed receipt with a slightly
   different vendor spelling is not caught.
 
